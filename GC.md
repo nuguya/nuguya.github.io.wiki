@@ -1,4 +1,4 @@
-[](https://lh3.googleusercontent.com/proxy/Y1iGx6SowGZSxx0A_Onzod2KtAkkMRcIWyYBFTnngVHHzGQqEkePhVFod-6JAl2_aVXgv8g_EP7uJszQKJjgDL-L1heangTyKbSdG7gExNh3-jbq)
+![](https://lh3.googleusercontent.com/proxy/Y1iGx6SowGZSxx0A_Onzod2KtAkkMRcIWyYBFTnngVHHzGQqEkePhVFod-6JAl2_aVXgv8g_EP7uJszQKJjgDL-L1heangTyKbSdG7gExNh3-jbq)
 
 힙 메모리에서 GC가 사용하는 객체와 사용하지 않는 객체를 판별하고 사용하지 않는 객체는 메모리 할당을 해제함
 
@@ -37,4 +37,4 @@ Major GC 역시 Stop the world로 수행됨
 
 [오라클 가비지 컬렉터](https://www.oracle.com/webfolder/technetwork/tutorials/obe/java/gc01/index.html#RequiredSoftware)
 
-[네이버 가비지 컬렉터](https://d2.naver.com/helloworld/1329)!
+[네이버 가비지 컬렉터](https://d2.naver.com/helloworld/1329)
